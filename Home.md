@@ -16,6 +16,8 @@ Nephos will be developed, using Python and few other open source projects, to ac
 ## Editing Configuration
 ## Adding Channels
 ## Adding Jobs
-## Appending Entities to sharing lists
+## Appending Entities To The Sharing List
 ## Reporting Bugs
+***
+# **This wiki is a work in progress!**
 
