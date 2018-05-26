@@ -11,7 +11,7 @@ To get information about the module version and author, `nephos version` or `pyt
 - __version__ <br/>
 - __release__ <br/>
 
-As soon as Nephos is started, a check for another instance of the same is done and if another running nephos is identified, the program quits (details at the end). If this is the only running Nephos, the logger is configured using the configuration file (see the configuration page). Moving on, database, scheduler, and maintenance module are initialized. 
+As soon as Nephos is started, a check for another instance of the same is done and if another running nephos is identified, the program quits (details at the end). If this is the only running Nephos, the logger is configured using the configuration file (see the configuration page). Moving on, database, scheduler, and maintenance module are initialized. For all this, configuration files are loaded into the program from config subdirectory (see below).
 
 ### First Run
 If it is the first time that Nephos has been run on the system, the client creates create the directory Nephos and it's following subdirectories in user's home directory.
@@ -20,6 +20,11 @@ If it is the first time that Nephos has been run on the system, the client creat
 - databases: stores the database for Nephos
 - recordings: stores the recorded streams
 - processed: stores processed mp4 files and associated files in directories to be uploaded<br/>
+
+### Configuring Logger
+Logger is the first part of Nephos that is configured and brought to life since reporting of most of the errors and information depends on it.<br/><br/>
+As stated in the configuration file `logging.yaml`, logging is handled in multiple ways; there is reporting in the console window for informational logs and then there are separate log files for different modules which store even the debugging logs. On top of all, there is an email handler which sends a mail for all critical logs to the specified address in the configuration file.<br/><br/>
+**NOTE:** Email handler depends on environment variables for working, more details on the configuration page.
 
 ### Database Initialisation
 If Nephos has been run the first time, by default two database files are created to store channels and share lists, and jobs respectively. The below storage paths can be changed, to some extent, but it is advisable to follow the default config.
@@ -45,6 +50,14 @@ Two tables are created for Channels and Share entities in `storage.db`. Channels
 - timezone<br/>
 
 Except at the first run of Nephos, database operations remain inactive unless invoked by the runtime commands. 
+
+### Scheduler Initialisation
+Nephos uses a background Scheduler with SQLAlchemy to store and run jobs from a database of jobs, stored permanently. This method allows Nephos to keep the stored job even at a restart of the entire system, carrying forward all the jobs that were added and also notifies of the jobs that have been missed due to the inactive scheduler.<br/><br/>
+
+The scheduler can at max have 20 jobs running concurrently, and the default timezone is set automatically using the system timezone. A fallback to "UTC" timezone is done if the system timezone is unrecognized.<br/><br/>
+
+The scheduler keeps running in the background while the program is active and executes jobs, detailing about them through logs.
+
 
 **NOTE**<br/>
 Only a single instance of Nephos can be run at a time, this is done by using a [PID file and locking](https://stackoverflow.com/questions/380870/python-single-instance-of-program) onto it when the code is running. This is done in order to avoid multiple errors but the major one is having two schedulers running at the same time. Two schedulers at the same time can mess up with the recording and also cause malfunctioning of preprocessing and uploading modules.
