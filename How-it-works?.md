@@ -52,9 +52,9 @@ Two tables are created for Channels and Share entities in `storage.db`. Channels
 Except at the first run of Nephos, database operations remain inactive unless invoked by the runtime commands. 
 
 ### Scheduler Initialisation
-Nephos uses a background Scheduler with SQLAlchemy to store and run jobs from a database of jobs, stored permanently. This method allows Nephos to keep the stored job even at a restart of the entire system, carrying forward all the jobs that were added and also notifies of the jobs that have been missed due to the inactive scheduler.<br/><br/>
+Nephos uses a background Scheduler with SQLAlchemy to store and run jobs from a database of jobs, stored permanently. This method allows Nephos to keep the stored job even at a restart of the entire system, carrying forward all the jobs that were added and also notifies of the jobs that have been missed due to the inactive scheduler.<br/>
 
-The scheduler can at max have 20 jobs running concurrently, and the default timezone is set automatically using the system timezone. A fallback to "UTC" timezone is done if the system timezone is unrecognized.<br/><br/>
+The scheduler can at max have 20 jobs running concurrently, and the default timezone is set automatically using the system timezone. A fallback to "UTC" timezone is done if the system timezone is unrecognized.<br/>
 
 The scheduler keeps running in the background while the program is active and executes jobs, detailing about them through logs.
 
