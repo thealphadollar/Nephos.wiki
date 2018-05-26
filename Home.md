@@ -1,6 +1,6 @@
 Welcome to the Nephos wiki!
 
-Here you can find all the information required to setup, manually configure and run Nephos on your system.
+Here you can find all the information required to setup, configuration and running of Nephos on your system.
 ***
 
 # Abstract
