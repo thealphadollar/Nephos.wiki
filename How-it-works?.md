@@ -1,5 +1,5 @@
 An overview of the working of Nephos has been explained. The code for the same has been documented appropriately and developers can use this as a reference for understanding it better.
-
+***
 ## Starting Nephos
 Once Nephos is installed into the system, it can be started `nephos start` or `python3 -m nephos start` depending on the method of installation.<br/><br/>
 To get information about the module version and author, `nephos version` or `python3 -m nephos version`. The command displays the following information:
@@ -58,6 +58,21 @@ The scheduler can at max have 20 jobs running concurrently, and the default time
 
 The scheduler keeps running in the background while the program is active and executes jobs, detailing about them through logs.
 
+### Channels And Jobs Handler
+Channels and Jobs operations initiated during the runtime of Nephos are handled by these two passive classes. They provide a link to work with the database and scheduler; listing and inserting new data.
 
+### Maintenance Jobs' Initialisation
+Maintenance jobs are used to ensure the safe and error-free working of Nephos. This is done via having multiple periodic checks and providing a report of them over the provided mail address in critical cases.
+
+At the start, it loads configuration from the config file `maintenance.yaml` and passes configuration to the concerned jobs, which are:
+-**call_disk_space_check:** To check if the disk space is less than a minimum threshold defined in the config file
+-**call_channel_online_check:** To check the status of channels, whether online or not
+***
+## Nephos Runtime
+Nephos is kept running in the terminal using a while loop after starting the scheduler. The loop also facilitates the incorporation of a CLI into the runtime, hence making the addition of channels and jobs dynamic. Logs are made available in the terminal itself, alongside CLI, which can be confusing at times. Nonetheless, any supported CLI command (detailed on `interacting with nephos` page) can be entered at any point of runtime.
+
+Nephos can be shut down by giving `quit/exit` command during the runtime; it'll let any of the pending jobs complete and then exit.
+***
 **NOTE**<br/>
+
 Only a single instance of Nephos can be run at a time, this is done by using a [PID file and locking](https://stackoverflow.com/questions/380870/python-single-instance-of-program) onto it when the code is running. This is done in order to avoid multiple errors but the major one is having two schedulers running at the same time. Two schedulers at the same time can mess up with the recording and also cause malfunctioning of preprocessing and uploading modules.
