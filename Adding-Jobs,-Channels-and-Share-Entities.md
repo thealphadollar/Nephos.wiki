@@ -14,8 +14,19 @@ Multiple jobs can be added using the `add_jobs.yaml` file as an example. Follow 
 
 ### Adding A Single Job
 A single job can be added using the CLI in the following manner:
-- `load job`
+- `add job`
 - Provide appropriate input to the CLI prompts
 - The log will notify of success/failure of the operation
 
-## Adding 
+## Adding Channels And Share Entities
+Multiple channels and share entities can be added using the `add_data.yaml` as an example. Follow the below steps in the Nephos CLI:
+- `load data`
+- Feed in the modified `add_data.yaml` file
+- The log will notify of success/failure of the operation.
+
+**NOTE:** If you just want to add channels or share entities, remove the other part along with the mention of the key `channels`/`jobs` in the modified file.
+## Adding A Single Channel
+A single channel can be added using the CLI in the following manner:
+- `add channel`
+- Provide appropriate input to the CLI prompts
+- The log will notify of success/failure of the operation
