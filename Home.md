@@ -37,7 +37,7 @@ Nephos will be developed, using Python and few other open source projects, to ac
   `python3 -m nephos start`
 
 ## Reporting Bugs
-Bugs should be reported in the [issue tracker](https://github.com/thealphadollar/Nephos/issues). Security issues should be reported at shivam.cs.iit.kgp+nephos@gmail.com to avoid exploitation.
+Bugs should be reported in the [issue tracker](https://github.com/thealphadollar/Nephos/issues). Security issues must be reported at shivam.cs.iit.kgp+nephos@gmail.com to avoid exploitation.
 ***
 # **This wiki is a work in progress!**
 
