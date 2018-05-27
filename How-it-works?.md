@@ -85,6 +85,7 @@ When a job is launched, it checks the status of the associated channel. If the c
 
 The entry in sharing entities is used by the uploader to add them to the share list of the file during upload.
 
+**NOTE:** Nephos uses ["multicat"](https://www.videolan.org/projects/multicat.html) for recording streams to the file.
 ***
 **NOTE**<br/>
 
