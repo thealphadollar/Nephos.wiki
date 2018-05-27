@@ -19,6 +19,7 @@ A single job can be added using the CLI in the following manner:
 - The log will notify of success/failure of the operation
 
 ## Adding Channels And Share Entities
+### Adding Bulk Data
 Multiple channels and share entities can be added using the `add_data.yaml` as an example. Follow the below steps in the Nephos CLI:
 - `load data`
 - Feed in the modified `add_data.yaml` file
