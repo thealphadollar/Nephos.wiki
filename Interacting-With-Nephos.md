@@ -10,12 +10,12 @@ The CLI provides options to add data to Nephos. This has been explained in "Addi
 
 ### Viewing Data 
 Currently added channels, jobs and share lists can be listed using the below options respectively.
-- list channels: Lists all the currently added channels with their details
-- list jobs: Lists all the pending jobs with their id and next-run's time.
+- `list channels`: Lists all the currently added channels with their details
+- `list jobs`: Lists all the pending jobs with their id and next-run's time.
 
 ### Removing Data
 Jobs, Share lists, and Channels can be removed using the following options.
-- remove channel: Remove channel by entering its name or IP
-- remove job: Remove job by using its ID
+- `remove channel`: Remove channel by entering its name or IP
+- `remove job`: Remove job by using its ID
 
 **NOTE:** It is advised to list data and verify ID/Name before trying to use remove.
