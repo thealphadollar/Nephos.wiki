@@ -12,30 +12,32 @@ Nephos will be developed, using Python and few other open source projects, to ac
 ## Installation (And Setup)
 1.  [Install Python3](https://kerneltalks.com/tools/install-python-3-on-linux-redhat-centos-ubuntu/)
 2. [Install Pip](https://www.tecmint.com/install-pip-in-linux/)
+3. [Set the following environment variables](https://www.digitalocean.com/community/tutorials/how-to-read-and-set-environmental-and-shell-variables-on-a-linux-vps) for email notifications to work.
+- MAIL_HOST: Host of the mailing service, eg. for GMail, "smtp.gmail.com"
+- MAIL_PORT: Port of the mailing service (for TLS connection), eg. for GMail, "587"
+- CRED_EMAIL: Email address of the sender
+- CRED_PASS: Password of the sender
+
 ### Install Using PyPI package
 #### NOTE: This method is compromised at the moment!
-3.1 Install Nephos<br/>
+4.1 Install Nephos<br/>
   `pip install nephos`<br/>
-3.2 Check if the install was successful<br/>
+4.2 Check if the install was successful<br/>
   `nephos version`<br/>
-4. Run Nephos<br/>
+5. Run Nephos<br/>
   `nephos start`
 ### Install Using Git Clone
-3.1 Clone the repository<br/>
+4.1 Clone the repository<br/>
   `git clone https://github.com/thealphadollar/Nephos.git && cd Nephos`<br/>
-3.2 Install Pipenv<br/>
+4.2 Install Pipenv<br/>
   `pip install pipenv`<br/>
-3.3 Install nephos' requirements (this step also creates a virtual environment to run nephos)<br/>
+4.3 Install nephos' requirements (this step also creates a virtual environment to run nephos)<br/>
   `pipenv install`<br/>
-4 Run Nephos<br/>
+5. Run Nephos<br/>
   `python3 -m nephos start`
-## How it works?
-## Running
-## Editing Configuration
-## Adding Channels
-## Adding Jobs
-## Appending Entities To The Sharing List
+
 ## Reporting Bugs
+Bugs should be reported in the [issue tracker](https://github.com/thealphadollar/Nephos/issues). Security issues should be reported at shivam.cs.iit.kgp+nephos@gmail.com to avoid exploitation.
 ***
 # **This wiki is a work in progress!**
 
