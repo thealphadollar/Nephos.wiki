@@ -72,6 +72,19 @@ At the start, it loads configuration from the config file `maintenance.yaml` and
 Nephos is kept running in the terminal using a while loop after starting the scheduler. The loop also facilitates the incorporation of a CLI into the runtime, hence making the addition of channels and jobs dynamic. Logs are made available in the terminal itself, alongside CLI, which can be confusing at times. Nonetheless, any supported CLI command (detailed on `interacting with nephos` page) can be entered at any point of runtime.
 
 Nephos can be shut down by giving `quit/exit` command during the runtime; it'll let any of the pending jobs complete and then exit.
+
+### Interacting With Nephos
+Nephos provides a minimalistic CLI while it's running. More information and methods to interact with the module are given on `Interacting With Nephos` page.
+
+### Channels, Share Entities And Jobs
+New data can be entered in Nephos, at runtime only, using the CLI. 
+
+As soon as a new channel is added in Nephos, a directory for the channel is created in the `recordings` subdirectory of Nephos folder. This directory is used to store jobs concerning the channel. 
+
+When a job is launched, it checks the status of the associated channel. If the channel is "up", the job executes. Once the recording has started, the data received is stored in a file named `[JOB_NAME][DATE-TIME].ts` in the channel's folder. 
+
+The entry in sharing entities is used by the uploader to add them to the share list of the file during upload.
+
 ***
 **NOTE**<br/>
 
