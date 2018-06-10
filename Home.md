@@ -21,11 +21,11 @@ Nephos will be developed, using Python and few other open source projects, to ac
    2) You'll be asked to enter the email address(es) of recipient(s) of critical mails
 at initialisation of Nephos. It is only asked on first launch, to edit it
 later:
-- Go to Nephos directory, default is $HOME/Nephos
-- Edit the hidden file ".critical_mail_addrs", multiple addresses separated by
+        - Go to Nephos directory, default is $HOME/Nephos
+        - Edit the hidden file ".critical_mail_addrs", multiple addresses separated by
   a single whitespace
-- Restart Nephos after editing the file
-- In case of any email address fails at RegEx match, it'll be listed in info
+        - Restart Nephos after editing the file
+        - In case of any email address fails at RegEx match, it'll be listed in info
   logs, ignored by config handler and you can correct it in the same file
 
 ### Install Using PyPI package
