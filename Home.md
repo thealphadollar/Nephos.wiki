@@ -30,21 +30,15 @@ later:
 
 ### Install Using PyPI package
 #### NOTE: This method is compromised at the moment!
-4 1) Install Nephos<br/>
-  `pip install nephos`<br/>
-  2) Check if the install was successful<br/>
-  `nephos version`<br/>
+4 1) Install Nephos, `pip install nephos`
+  2) Check if the install was successful, `nephos version`
 5. Run Nephos<br/>
   `nephos start`
 ### Install Using Git Clone
-4 1) Clone the repository<br/>
-  `git clone https://github.com/thealphadollar/Nephos.git && cd Nephos`<br/>
-4 2) Install Pipenv<br/>
-  `pip install pipenv`<br/>
-4 3) Install nephos' requirements (this step also creates a virtual environment to run nephos)<br/>
-  `pipenv install`<br/>
-5. Run Nephos<br/>
-  `python3 -m nephos start`
+4 1) Clone the repository, `git clone https://github.com/thealphadollar/Nephos.git && cd Nephos`
+  2) Install Pipenv, `pip install pipenv`
+  3) Install nephos' requirements (this step also creates a virtual environment to run nephos), `pipenv install`
+5. Run Nephos `python3 -m nephos start`
 
 ## Reporting Bugs
 Bugs should be reported in the [issue tracker](https://github.com/thealphadollar/Nephos/issues). Security issues must be reported at shivam.cs.iit.kgp+nephos@gmail.com to avoid exploitation.
