@@ -62,13 +62,17 @@ info_panel/main/views.py -> The Routes and it's handlers
 
 ---
 
-Testing
+## Testing
 
-Testing the Web App can be done by running py.test
+Testing the Web App can be done by running `py.test`
+
+The Tests are written in `tests_web`
+
+The Setup For testing the flask Application is in base.py and the tests for the codebase is in `test_main/test_main.py`
 
 
 ----
 
-Running the Web App
+## Running the Web App
 
 The Web App is run by visiting the web directory and setting up the FLASK_APP enviorment variable to be equal to webServer.py. Once you do that run it with flask run
