@@ -1,4 +1,4 @@
-The Web App is based on the Flask Framework and is divided into multiple forders for Simplicity.
+The Web App is based on the **Flask Framework** and is divided into multiple folders for Simplicity.
 
 The Web App offers the following routes:
 
@@ -44,7 +44,7 @@ Updates a Given Channel
 
 ----
 
-Filesystem:
+## Filesystem:
 
 webServer.py -> The Python Program that starts the Web App.
 
