@@ -4,43 +4,43 @@ The Web App offers the following routes:
 
 `<url>/` - Home Page
 
-Currently Returns Hello World
+* Currently Returns Hello World
 
 `<url>/channels`
 
-Currently returns an HTML template that renders all the channels into a table and from it you can edit, delete, update other Channels
+* Currently returns an HTML template that renders all the channels into a table and from it you can edit, delete, update other Channels
 
 `<url>/api/channels`
 
-Currently Returns the Channels in JSON format
+* Currently Returns the Channels in JSON format
 
 `<url>/jobs`
 
-Currently returns an HTML template that renders all jobs into a table and from it you can add or delete other Jobs
+* Currently returns an HTML template that renders all jobs into a table and from it you can add or delete other Jobs
 
 `<url>/api/jobs`
 
-Currently Returns All Jobs in a JSON format
+* Currently Returns All Jobs in a JSON format
 
 `<url>/delete/channel/<id>`
 
-Deletes the Channel based on a Given ID
+* Deletes the Channel based on a Given ID
 
 `<url>/delete/job/<id>`
 
-Deletes the Job based on a Given ID
+* Deletes the Job based on a Given ID
 
 `<url>/add/job`
 
-Adds a Job
+* Adds a Job
 
 `<url>/add/Channel`
 
-Adds a Channel
+* Adds a Channel
 
 `<url>/update/Channel`
 
-Updates a Given Channel
+* Updates a Given Channel
 
 ----
 
