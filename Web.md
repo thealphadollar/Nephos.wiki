@@ -46,19 +46,19 @@ Updates a Given Channel
 
 ## Filesystem:
 
-webServer.py -> The Python Program that starts the Web App.
+`webServer.py` -> The Python Program that starts the Web App.
 
-info_panel/__init__.py -> This is where we initialize Flask, SQLAlchemy, etc...
+`info_panel/__init__.py` -> This is where we initialize Flask, SQLAlchemy, etc...
 
-info_panel/static -> All Static Resources, JS files, CSS Files, you name it
+`info_panel/static` -> All Static Resources, JS files, CSS Files, you name it
 
-info_panel/templates -> Where all the HTML templates are stored
+`info_panel/templates` -> Where all the HTML templates are stored
 
-info_panel/main -> Where most of the routes are living
+`info_panel/main` -> Where most of the routes are living
 
-info_panel/main/forms.py -> All the Forms used by Flask
+`info_panel/main/forms.py` -> All the Forms used by Flask
 
-info_panel/main/views.py -> The Routes and it's handlers
+`info_panel/main/views.py` -> The Routes and it's handlers
 
 ---
 
