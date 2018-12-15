@@ -10,6 +10,9 @@ Below are all the Nephos' dependencies:
 - SQLAlchemy
 - google-api-python-client
 - oauth2client
+- Flask
+- Flask-SQLAlchemy
+- Flask-WTF
 
 ### PyDash
 [PyDash](https://pydash.readthedocs.io/en/latest/) is used to make the process of data insertion and extraction from data types, such as python dictionary and lists, easier. An example is given below.
@@ -48,3 +51,14 @@ Nephos uses PyYAML's `safeload` method to load data into the program. The method
 [OAuth2Client](https://github.com/google/oauth2client) handles all the authentication; we use flow method to authenticate with the google Drive.
 
 
+### Flask
+
+[Flask](http://flask.pocoo.org/) Is a Framework used to make the Web App. Flask Handles every interaction on the Web User the User Does
+
+### Flask-SQLAlchemy
+
+[Flask-SQLAlchemy](http://flask-sqlalchemy.pocoo.org/2.3/) Is a Plugin for Flask that is used for to make the database connections. 
+
+### Flask-WTF
+
+[Flask-WTF](https://flask-wtf.readthedocs.io/en/stable/) Is a Plugin used for creating, rendering and handling forms in a flask web app
